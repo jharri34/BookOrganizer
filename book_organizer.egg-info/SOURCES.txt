@@ -1,0 +1,7 @@
+main.py
+pyproject.toml
+book_organizer.egg-info/PKG-INFO
+book_organizer.egg-info/SOURCES.txt
+book_organizer.egg-info/dependency_links.txt
+book_organizer.egg-info/requires.txt
+book_organizer.egg-info/top_level.txt

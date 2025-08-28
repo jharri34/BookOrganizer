@@ -1,0 +1,3 @@
+rich
+EbookLib
+PyPDF2
